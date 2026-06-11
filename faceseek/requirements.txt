@@ -1,0 +1,28 @@
+# FaceSeek — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core CV & ML
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Face Detection
+ultralytics>=8.0.0          # YOLOv8
+
+# Face Embedding
+deepface>=0.0.79            # Wraps ArcFace
+tensorflow>=2.13.0          # DeepFace backend
+
+# Similarity Search
+faiss-cpu>=1.7.4            # FAISS (use faiss-gpu for GPU environments)
+
+# Data Processing
+pandas>=2.0.0
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# Web Application
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Utilities
+tqdm>=4.66.0

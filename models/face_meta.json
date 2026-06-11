@@ -1,0 +1,122 @@
+[
+    {
+        "image_path": "data/Hanin/hanin1.jpg",
+        "face_index": 0,
+        "label": "Hanin",
+        "bbox": [
+            11,
+            38,
+            229,
+            289
+        ],
+        "detection_conf": 0.8572180271148682
+    },
+    {
+        "image_path": "data/Hanin/hanin2.jpg",
+        "face_index": 0,
+        "label": "Hanin",
+        "bbox": [
+            126,
+            101,
+            187,
+            193
+        ],
+        "detection_conf": 0.8505703210830688
+    },
+    {
+        "image_path": "data/Hanin/hanin3.jpg",
+        "face_index": 0,
+        "label": "Hanin",
+        "bbox": [
+            165,
+            20,
+            360,
+            264
+        ],
+        "detection_conf": 0.8682535290718079
+    },
+    {
+        "image_path": "data/Mo/mo1.jpg",
+        "face_index": 0,
+        "label": "Mo",
+        "bbox": [
+            111,
+            117,
+            287,
+            381
+        ],
+        "detection_conf": 0.9114261865615845
+    },
+    {
+        "image_path": "data/Mo/mo1.jpg",
+        "face_index": 1,
+        "label": "Mo",
+        "bbox": [
+            64,
+            104,
+            95,
+            140
+        ],
+        "detection_conf": 0.7474532723426819
+    },
+    {
+        "image_path": "data/Mo/mo2.jpg",
+        "face_index": 0,
+        "label": "Mo",
+        "bbox": [
+            13,
+            9,
+            69,
+            95
+        ],
+        "detection_conf": 0.8838317394256592
+    },
+    {
+        "image_path": "data/Mo/mo3.jpg",
+        "face_index": 0,
+        "label": "Mo",
+        "bbox": [
+            184,
+            58,
+            255,
+            166
+        ],
+        "detection_conf": 0.8237026929855347
+    },
+    {
+        "image_path": "data/Omar/omar1.jpg",
+        "face_index": 0,
+        "label": "Omar",
+        "bbox": [
+            318,
+            288,
+            399,
+            403
+        ],
+        "detection_conf": 0.8647205233573914
+    },
+    {
+        "image_path": "data/Omar/omar2.jpg",
+        "face_index": 0,
+        "label": "Omar",
+        "bbox": [
+            612,
+            845,
+            702,
+            967
+        ],
+        "detection_conf": 0.8375386595726013
+    },
+    {
+        "image_path": "data/Omar/omar3.jpg",
+        "face_index": 0,
+        "label": "Omar",
+        "bbox": [
+            217,
+            193,
+            360,
+            384
+        ],
+        "detection_conf": 0.8808391094207764
+    }
+]
